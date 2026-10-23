@@ -1,0 +1,36 @@
+Live phrase model — active manifest recordings
+==========================================================
+Training recordings: 150
+Phrases: 5
+Feature dimensions: 10620 (6 ordered temporal bins × 1,770 per-frame features)
+All readable frames used: 16705 across 150 recordings; per-recording range 31–322
+Grouped recording-level folds: 5
+Cross-validation accuracy by C:
+  C=0.0001: mean 85.3%; folds [0.8333, 0.9667, 0.7333, 0.8667, 0.8667]
+  C=0.001: mean 88.0%; folds [0.8667, 0.9667, 0.8333, 0.9, 0.8333]
+  C=0.01: mean 88.0%; folds [0.8667, 0.9667, 0.8333, 0.9, 0.8333]
+  C=0.1: mean 88.0%; folds [0.8667, 0.9667, 0.8333, 0.9, 0.8333]
+  C=1: mean 88.0%; folds [0.8667, 0.9667, 0.8333, 0.9, 0.8333]
+Selected C: 0.001
+OOF accuracy across all recordings: 88.0%
+At 0% confidence: 150/150 accepted; 88.0% accuracy on accepted recordings
+OOF confusion matrix (sorted label IDs):
+[[27  1  1  0  1]
+ [ 2 25  1  0  2]
+ [ 0  0 28  0  2]
+ [ 1  1  1 27  0]
+ [ 2  0  2  1 25]]
+OOF classification report:
+                  precision    recall  f1-score   support
+
+See you tomorrow       0.84      0.90      0.87        30
+Can you help me?       0.93      0.83      0.88        30
+       Thank you       0.85      0.93      0.89        30
+    Good morning       0.96      0.90      0.93        30
+    I need water       0.83      0.83      0.83        30
+
+        accuracy                           0.88       150
+       macro avg       0.88      0.88      0.88       150
+    weighted avg       0.88      0.88      0.88       150
+
+Live camera accuracy can differ; cross-validation is not a guarantee for new speakers/devices.

@@ -1,0 +1,13 @@
+pandas
+opencv-python
+numpy
+scikit-image
+scikit-learn
+joblib
+pyttsx3
+pillow
+mediapipe==0.10.10
+flask
+flask-cors
+requests
+python-dotenv
